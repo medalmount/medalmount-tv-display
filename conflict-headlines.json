@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-11T00:52:46.530782+00:00",
+  "updated": "2026-12-11T15:57:03.002017+00:00",
   "items": [
     {
       "source": "The Guardian",
-      "title": "US House passes fourth war powers resolution in effort to end Iran war",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1dhU0xQUE1pUGVaUERzZ0lVZm8tZU56QnYzZ0tyWXhDVE9XM0ZVVFlOdExQQXZ1N243TW5PSzEyN0pqanFIOGhPS3hNYmx0Z2FYUC02cFI5MF92Ny1iUkdzNmc4aEZraWZKeThXRnBmYzBhbVdlb25lQWNHd0J0dWRCd3N2RGVCNXdtTElQNFRPX0xpRzRZ?oc=5"
+      "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5"
     },
     {
       "source": "ABC & Headlines – Australian Broadcasting Corporation",
@@ -12,9 +12,14 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUHg1ZVpZZ3Q2NHFZX3ljQjRBVldfS294ZFdrT0FEZl96TDU2a0todlRjVnpsMGhDZDRIZnhpNzdEbGRPNk12MlVpODd3T1JOX2F6a0NxeGUtSllqS3pqSXctWjZlcWVpMUxBMVZnNlVqX2M4Vkg0QXFNb210c3FzWEdvcXRjSkFibWxmbkJObTZXdUtmZ3BpTVJZNVQ1TFk?oc=5"
     },
     {
-      "source": "BBC",
-      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uNERCRklLdFBjNnNTdXpsVkR1VUZmSWRxYU9EU1VmeHNTbDl6RWNlUi12TlZlZFkzUjdPZ0g2elVQUXhUeDA2OXo0Uld4SlN5Q1dDWUxTaVZ4UE0?oc=5"
+      "source": "Reuters",
+      "title": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Russian strikes kill at least 16, target key infrastructure across Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZG9iZ2U1SHY5S3ZQdU9rTWlON3A0X1pZRTFGM3FLcUI1M2lONEJlOG5IdERoN25DUURsUVNHQXBVVlAyUGI2Q1dHczVJU1BGblN1UXV6SmprLWZJdGlSbDlES09qNHhyRWd6LUw4Uk9ZVTZRRUtKSmdUdkYzcmlsZTlKc2ZUZ3RFd1FubkozREJwM3h1QXduUEw0ejVLbVViMFdTSmc2MnNjeXPSAbABQVVfeXFMUFB6S1FwU2VwLUM5YWJ6bWRMZFdBTF9rQWxKczh3d055Q1laWnBONVM0ZEM4MGJkN0I4WkNfdHAyV1hpYmk0N3BCYWk5N0xFTkJRTFdLVl9VRVprOFkwb1ZBTUltM3BfTnBKZXpRbzAyaWcyMDhaYUtrVUVyQk5RSFBvNVpMaFlfMlpVWDdsaUtiYWlPLXVEck9ocUxJYVRqbWxab1BDTVoxOXpxWGE2Skk?oc=5"
     },
     {
       "source": "The Guardian",
@@ -23,73 +28,68 @@
     },
     {
       "source": "Al Jazeera",
-      "title": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVphSmFoTzJURTd0TzFsVnhKNlFmMVhBeXRrZmhEQi10YlpwTy0yVXhwaVgzRGdrRko0dWFBRXhRd21FT1Uzd1J6bVhJM0l0dGwycTd5THhHdWtIOGlvSEh6YWdFdTBOWDJKNkZFaW03SGNmcl9ocy1DeWljQTQ0eWpzRzlLM3BzeXJ6ZjZFRGFfTjh6MVpPeE9td2VENWlZMU5NR3VyYWVteFJBa0ZBMk4xV2g1c1I1MVFzTDBYV1FWQdIBxwFBVV95cUxOeDEzbUxZeWZQTmd2TUljRFZVcFJVRWJucXNmUVVlRVhKS2lyOE45MENMZmZwNVdYdUY3VktZSVZYRXRUd2owMFBWaWNFX1k4VGJ4VTIxN3RET3FhV3gxRE9IeFl1RGNnX3BXOHdCNkJwT3RvSVd1dVRTLUUyanRhc1N6eEtKdGI2RU9xUjJvZHlMaWJMWWRyMWE1N1ROWW5fcEV3U0p3NGs1WDJWSFVNNWt5N1pEX04yMnk1Zk5BUlVrcy1zVW1v?oc=5"
+      "title": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDJGeGxWZlFrY1ljdDRlNm1heUlQVUdVZE05YmI4N0JkOU9lbFdRSGd1X1p1LUU2T2xieDYtalRoR1I2RnVYamp1NkMxSzh6X3hlQ1QwLUFuTWxqSDVzRzZFZGxjQkhhaGRkdzFlV0d1OGtEY3hiUnpJODNlVnhjM29yWU04WlAxOEZtY01uaXFwTzdFMVlLcFhxeDdMNkY0bHk5eDFsZW93eXBYa3Y4aFRnZ09OYXMz0gG-AUFVX3lxTE0yblNXeXZhS18yR3pjT2hMYVdpSURkLUk1VHhWZHk3cGpNQWl6Sk1Uak52dVZJMXhhZnQ5TzJPV0tIRXQyck5CM0dXOUEyWnBKbElRSXVrTGM3QkpFS2pxQ3hnSE53aTBxN0p4TnBwbVUwaWVwMm1EeTdEd090cEFEYmtoaGhGSmVnWmoteklUQndxVkNGb3ZZSUdLd1E1RkI2eXpoMkhQc2l0UDMtQ3FaVFRmZERqN1hxbmE3YUE?oc=5"
+    },
+    {
+      "source": "The Guardian",
+      "title": "Senior Ukrainian general among four killed in Kyiv car bombing",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzhQckE4V0lnOWY3UjhNS1dfRzE5U1pObTFyQUpWdEw3UXRYcFU1c1VpTTZOYWJrWkZpLUJNMlY0Y3M5MFhHeEljeHVHVmM4T0Z0bmp0Uy1rQnBOdm5wajc0S2t0ajJsbEkwTmNMRVAzWnR4cERKdFFJUnVveVFCbXBxeVVPalMxanhPNEhnS0kzZ3pPUER4LXZFUQ?oc=5"
     },
     {
       "source": "Al Jazeera",
-      "title": "Qatar forecasts $5.4bn budget deficit as Iran war hits revenue",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2ZVZkt2Mmp3SURxbEUzTll6N1Y5YjBGaTN6b2ZsbFpvWmo2Y1NGOEw5MlhoUUJxaFpqcU9wM2NkMzUtaVNIaXVLdWVUcGtlNDF0dVcybnRuLTVjRjJZOU5fVFZiUDFITWVLZF95bkVjNjU5dV8xcERJY1RCOWZMT0JEUmZwaGUxMXFWUkJPRjZQaFYwNEtCOWFaUk1VdXZLakR4T3d0cjh0Z09RMVJlYWVOONIBuAFBVV95cUxPTi02U2NKVlNnZTJZTWpyVWV4aC11am1ydk1kbzFoR252LWcyQmtMMFYyYVlScEltYm1RV0VWT28tV1l1YVRsS2xhZklTajFycXdDNk1RUWhfQlBxNkVqQlEzSUVNTmxUbUU3a0lEOE53Z0tQUmItZGtMRGxsQnVVelNXN3doZ3hGMHQxUTNVb2dTUE1ZS0ZWZEhzRWJrNENmVEdKZXdOQjBLbVQwQnJnLU5UekdnYjBO?oc=5"
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREFkbGQzNVllVDBsX1N3NjIwM1laQXA4ajFGWWhaWWs3NGlsejltNUFBVUprdjF1bUE1azZnczFnREhFbnRQb3FVbks4WGJOTlRuNHAxVU5TVWlsSkFSQ0pSMlRIS2hjX1FLSXBoRi1KZDdtWnZNaUc0OG1oUkhueHBoV0QzV1Bma1lyYk5yb1hHb3ZtRkdyZ0wxcEl3b1VuaUp2ZmxVRDdTSzlhY2RKR3Y2MNIBuAFBVV95cUxQRzRybC03UzNaa0JncGd0ZEFWN2ZCMHBKZDFPek92TkRISlU5eWNuZDZLTVh0cWtnSVV2SDhlUkQyd0VIWTZyZy16ZEY5eTBLTmtHWWNpWW04OEtCcVppTFUtQXR1TVotemhJNXZXakREbnJ6V3dqSFRRZUZqRlFBaWticTdoTjl4VWlCcHA3dThCNHR2bWVDY0cwZnNrdV8tNDRxc0czbkhMVHZDbW0ta0pJTmpoQ25E?oc=5"
     },
     {
       "source": "Al Jazeera",
-      "title": "Iran closes some schools to save energy as Rubio defends US pressure",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHpneGZkUEI0VE1YdFpIdkhwN3pvcVJmRDV5UVRHdnoxeTdxSnM2SDJFaXpNOXVWLWN6RHhkbm12VWRoTGF4bXZPZDZYSUlPVjZFMF9xNUpMWmo4WnVJU0lHNTU3TFRWaTBIZm9zSGdaMU54eGdtaDdfbnFlOGlPSE5rSFV2YTY2VmpOeW1UOThURlB3X0JIMUxPMG9qMkNjU2dDMzBsUGxFeG13Nlpr0gG0AUFVX3lxTE8td083UmVremlkcy1VZ2VHV0xqM3dZd25ScUdWN25ZYkViV0tZeE16aG9POUNJU2cycDROQTdBQlNKNzVHYnNYUGxBUVdfcnRRT3VCUFdvemtLcnlfM1J5WWtmaTBwb0c3emZ5cnFVTHkwZWwta18zV2pUVVpiLV9kcXkxc25XME1aOXNYSGlfN1hUbVVTdkhCeGZnNzRjU0MzaWJiSGRlSDFhd0d3T3dyTjJTdA?oc=5"
+      "title": "US House votes again to end war on Iran, with support of four Republicans",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXRPSV9JcnFBaktuMFl1dWwxTjhQOXpaTEpBYnBCTGlxcUU2cE5fbDI0dEtPWU5JSlNIRk5zelFaMWpOYlhXYjVJbHB6eTFZazJLTXpXVzZqaEt0OWFLYk14TzlxWjl6SmtHTUNTZS0tdGZqd3RKdjRHNlFzdXF6WEthazBWcmJadnVoZE1LMWtpSEo5MjBLVy1ZVmtmRWVQd21keXVUc1NiNnYtTFJGajVLdS3SAboBQVVfeXFMTUdqSWZWenh0WnAtVktwa3I0RWhWLVJOd3VuOHJpUXlIZDVXdWl1ZThIaVJucE0zdWZwbnZfQUl2OVZhNUNmb1ptUjhEZEdWdDBxa3M5YjFnemp0UEQ4Ni1KN2Q1amRnRXNjaTUybV92Y2VJTHU0cFBmVE9WRDV0SWpUZlZFdEdVQzMtc0U0dzctOGViQjdXSmdMLVVKRlBwQkUzbUZoSXdYUlRlUEZtdXJJUTFOX3l0clhR?oc=5"
     },
     {
       "source": "Al Jazeera",
-      "title": "Women in Yemen face growing hardship as war rages on",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQm51c3VLZ0k1Nml1UlI1ZDM2TUhfazY0V3hhZWMwUlRrMllxd09xQlgzVnVacy10dHdlUUpvS0MyNUVSaFlBd3ozS1g1eldHRHN3LS1Kal9GSTBtRV9wTFhORGZUNjhFZUp3UUNXeXB3azRnZTBvUEpBeEhiZmhQUkV1bGljdUFlQldUaXd1T3FYdFV5N2xUbUc4RG5jNGlvYXZXZEx0QdIBrAFBVV95cUxPSjdaYVpqakNYTlpYN2IwczdmalItZm5fWDJDd1NGUGtRdjNJNTNDWVp6ejhzaGtlM0lUWTlCeXIwT2g4SDNwanR1aVk4TlZWZElVT0JXV1VPY0dfTS1Ca3NlajBGT2ZLSVhfRHVaNWZvc3phU19sQmtkZzB6Sk54dDA3UzdzbWZLOTh6S3lBcjJvclpzRDRMNnl1S1FtYUl6SWFndmRYbndJT2tJ?oc=5"
+      "title": "Israel did not commit genocide alone: Complicity demands consequences",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOGhmc1VQUE9tSF9Mc0hQRlRneXY5MWhKVFJHZjV5S2hDZ3JUcFFSUXJCTE9FMGlBY241aDlKMFU0dHA4MHJIdTBJS1h1azhKT2ZSMmNGVnlaczUyQ1hqNWd3cWtJWENrdVI5dEE1dE83UFZrWVlPSHVacHVycGFub3ZoM0ZBLWZFMkdFTzN0WUd1Qnp2YVBFUGRuSWg1QTFFQnhxdm5LSHhNUHo5ZjhhZG5fRXTSAboBQVVfeXFMT3FDY3JmdFZ5LUZGZFJaT3BzeV84aVg3cXFQLW1nTnVBbDFGV0d3bWh6c2huVlcxZlBvdjVXSGJ1aEhBdE5NVF9MZlZBSFBrMHZwZlYwV09xNnc3VERnUFdMbFdOcUg1UjFCLWFzaTdXY1FRalJkWXBWNWgxQmJhTlZrSHVGWWl0RlRkUDVCZWlGdjRhcXl5c05LdkJpZlF5R3N6Y3BTX2tyemdZbmR2cS1KWkNYTkU3Ujdn?oc=5"
     },
     {
       "source": "Al Jazeera",
-      "title": "Netanyahu out, Eisenkot in: What changes for Iran?",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUE0yLVhhY0JIU2RJalRGdXhDQ1dUZ25hdDM4LUxQcUJZaHBtaG9JTkpjQ2JMUzhvU0IxNjJVTFVYeEkzcS1WYzRlMnJJNDJzRktsWGFsRWNNRXFQcS1WSWJob21wTmhwSlVRZGhrTDFzbldWRms5NV9iSzdyRnhRVHBaZk5ORG5lU0poVHR4VlREaTjSAZgBQVVfeXFMTWN5NXg4cGNMQmJOZktaSU5pekZmdGg1YW1rcURhNkt0bF9raDVEUVJSRDVJUWRfS3Y4QUc0eHllTGwwT0NhZWp6dTZoZG1DUWNDTWUzWjB2V3F6bkduM1ViN0dXZzFmVkpoMHdNQ3Mzcm1waXVwbXRoZHBJYkYwOE5UbXowc29MMWdpdjN0a3Vvb1V1NVY2QnM?oc=5"
+      "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3R1ZGlZR21vZmxtTmlrM2x1YlVxMEg1UklBZjdPZDlxNUJwRXJocDZvQ1haSld6Nm9iYU9HeGNfbVh6Tm1fTFQ1YjFtMXV6NE9TNW5lZEw0cUZzRE5VSnBEZzBNZTZoaDNQQ0RtSF9ZYjZBSWNDbXdJTUdKcjg2VmJueFVVTXliaVczSzF2aEJkZHVsOXVsM3Y1OUp4eFRNaDJpMnF2LXA5bzd2VnfSAbMBQVVfeXFMTzV2R0l3TkwzdVM0N1Z0RDJENWJKZ2x1bXBFRGV3aTNmSG9DSXJaNDJoOUZNLU52VXlWX2VhTFZEVHdERlRpbzZZRjQtMHo0Z1QtVVBFMm9adEl6aGxTMkpUWEVqNGRpNi1QWGZZVEd3N0lkQWdXYl9VSGMwVkNJQWdBSEo2VFFaTVN2N1Back1JcGhTZTZpdDVYTC1Xc24weU9Fa20yVEZtbUpjellXOEswUUk?oc=5"
     },
     {
-      "source": "Reuters",
-      "title": "Explainer: The challenges awaiting Gadi Eisenkot, Israel's new leader",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekw5dXFjQ0dRZWotLVlUbXlfRVhfSEtuMS14cnpvTmVSa1hsZjdlYzhadU42cjlzQ2ZCbFc1NUZhMXRKWFIzRmN3cnhCZG1BZnI1cm9wdnNKZ0xJelhmV3hRRU1MWXBGZGZoelljMnBqSUxlOEQzZERuSzJFZmNDaXBMeXRENFdQMDVQcmhOWTFMdVc5bVM0VVpZaXZVdWx3R0JLSHJYYm5hbUg0MzhMcU13?oc=5"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Putin refuses to give timeline for ending Ukraine war",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVNnM2pNMGR5OFdMb0R4N1NTdmZrOGdvQWJ2bFVxOU5HZ0x6b3VqQzEtcXZxbUZGR0NhSDNOUkZrNUkzYVRVZ3psUDZsRU5MTEtyd1VGOGpKTVVNcktHdWJIM0hIaC1xVFo5S2R0VXFYLTlZeVFvUXAtV2RjUmlyQjREMkx4SGdacjJiSkhOZDcwY1ZyVVUzVHhsaENuR0VvVFJqOHhIZ0bSAa4BQVVfeXFMUGZqQm5pQ3hVUm9SNU1tc2x1WThrUzlzUF9aeWdSRFVRc1ZxbG9Ud1dDd2pYZHoxRlB5NnhjT1lpVFExTm1uSGxYVGdiLVZGbGdwanQ3SkxqYkd3WklFQlBoeTZoVl95NVRUUmVTV2tndTRxUGVJTWJDalBBeE9kN3M4blFjZDRXaDRkaEVhVVRGNVVyYUM4U0dhNGhoV3NNT1JoQ1BXcmN5cFpGRkhR?oc=5"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaFlHcktwenZ3VjVidnY0TmJuc0FidW1jOWNrSm5RX0RMNVJlTzdpY2tCUmw5OGozaWY1dE0zVlVHbU1hb3dfdm5scDFYcUV0dTkyYXBkYXhMbzlHMF82MERTUEVmemZpUjBYRmlmZ2Vrai1TSjhWNFlUcnFBRHBHRFViOWtwcUwxSFl6NHc0ZThYcjJoLUloaWswOF9oMmp1VGhac1JaTWhkb25hUVM3NkdLUC1uQmfSAbwBQVVfeXFMUHpjV1czSkU4djFDRXIydGdydl9oMEZjS2w0WFhkVzZxTXN2em15OHZvdlkyR3Q5Sm02SFI2b1RTX2hObl81a2IwTzFlYUxzaWhmMmo0MXZRcS1zV0ZOdkNBV0pfV0U4MHFITmpuQVJOX0RqbGpSVTItQ0ZaYlQwdXpoWHI5WHIza2loUVhBUnpJWkVlNGxhSlBaZHZiRngtRWNrZWFPc1dKbDZqOVlVTDlKbXBuS3NIQTJUbFQ?oc=5"
-    },
-    {
-      "source": "ABC - Breaking News, Latest News and Videos",
-      "title": "Putin says war against Ukraine will end only once Russia captures eastern Ukrainian region",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUDkwSXNlaUpseHBHN0dFTlBRUml1MWV1S2VVeDA3Q3A0MFd5Mk12bDhjMjUzMWlsbVJaM0dDVzYzcGdHSnlOdzVCT2std09LU002SjJ4dEJpUHg5Wmg5M2RGYjhzMnRMOW5fU3V3ald3aHpraVZwR095ZXV2R2E3N19PTjEtZUhURi0xUnZsY2c0RFNXS1UyMV9XWGxvZldnWEdKaHJKSGN0QdIBrwFBVV95cUxQT0VUQ2FXLThLZDZoNEVxdXV4MzdQemI0Y2h5cVJ0VlMwWW43MWRtZzZJQ21MV25JX2N1WTl1QXRfV0tmbzZIZjZmRVU2LWNTWkY2X3l0WnNIUVFMbVBLOFpSWjZ6TS1UNWZkUGxKdUlWWG4waUJiaTZNYmpEaU5ScU9IOXNPbEJZUnM1TjdrTDdmOUlJbmZ3M0NzQVJnVmxpTGdmcUNPN3BOaERxZGZ3?oc=5"
-    },
-    {
-      "source": "Reuters",
-      "title": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbmNlaVNxNkFLdDNCY0VobmliUFRWWHFVLTF1ZHZDOU9ybmJFYlA3OUt3X0N0WloxbVg2bDZWczZlZ3VoWkF3eWdyWE9oZzJnS2Q1eEo3VU1kX25pZzAzUWdUdDJKMjBWeFZ6eGh5em1KMU1jTkFEYTN0UUdwNExYWjJKUW5yeFJpLXRZYlcwR1ZERDQxNEJiMktwLTRLX01mck9jdG8wSktRNWxI0gGyAUFVX3lxTFBCMTB3TlRCbkFYMGMzXzAxaFZNTHBzeDBOcGJtT0RzMk42ajhMWGZXQzQ5R1hGUFV0cDFaa3ZsNWFScGttYWNTVGh1d1VONkRncWtRX2hSX1duSjR0Vmd1VnRuZENQLWpJVW8weHBaRmZYSmtHOHZMbUtTMHR5eEUxM2x6Mnc1S1FCT3QxUWE3WDZvcVNTTjZ4WGp6clNBbTM0NVY4RFNWVzVlczIzWlpGbFE?oc=5"
+      "source": "The Guardian",
+      "title": "US House passes fourth war powers resolution in effort to end Iran war",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1dhU0xQUE1pUGVaUERzZ0lVZm8tZU56QnYzZ0tyWXhDVE9XM0ZVVFlOdExQQXZ1N243TW5PSzEyN0pqanFIOGhPS3hNYmx0Z2FYUC02cFI5MF92Ny1iUkdzNmc4aEZraWZKeThXRnBmYzBhbVdlb25lQWNHd0J0dWRCd3N2RGVCNXdtTElQNFRPX0xpRzRZ?oc=5"
     },
     {
       "source": "BBC",
-      "title": "Kabila's rebels ask Burundi to stay out of DR Congo conflict",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WcnRDZmhNeTNETVc4aWROMDNwTkdNcTV5akN5eFJjUFRuaV83Z3puWHhYMmRlSHhCLTFtM3BhV0luSEZqbFl1X3dlcWVyVXVXTlBnZVRZS01HUG8?oc=5"
+      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zT2dXT3BVQURENzN1V3J6ZW5aTVFpZE83QmVhdGZHOW85NkhxZHR3akNjTFpsMEVQQlV4WXl6UDRiQnF2QWFzYmZtWGRWdnBfaTJxWUI3LVE4b0E?oc=5"
     },
     {
-      "source": "Al Jazeera",
-      "title": "Several areas of South Sudan face risk of famine in 2027: Hunger monitor",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0F2YWNZZXVTcVFTMHhyNkhZazdiRTFzNTUtNG00eXdHMHY2bk9tSWxucExiOHZUWGVzbWpZalBkQm1TVWQ3bzRrZHlPaWRkbVN2aDFFRUtESHFGcmdsTWtuS2RubnpKSlpxSHI0c2lsSGhhZHl1TlBhWTdXQmxrVXdyNFJpcDg4Q2lFVlRHMmJWTHhaOTRFRDNfOTFnZ3hSU1R0R1pXSzZTZzcwcUllVHIxb9IBuAFBVV95cUxNQUJvb2lFbUdBbm4xdlhNc1M0ZFRvN3I1d0JscTJfMDNHTUh0aVg1aVF6MjFaU090ekpFdlFpMUI3RGJNYVhfU1g4SXN1ME5ZRWU2dEExdklEVThPdEZEX0NZcG1TTkNFaURjMEtONVBHUGNVWUQxMEt0dG9KdXhadEhDSWRLT2FvcTVwWlZlWGlXRWl1MHNrOFlSME9Uc1VFYllJcmRVZzR0VlpWeEJLWWU5cGNyel90?oc=5"
+      "source": "BBC",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSEFCdjRyNGVUQ0UyQ2EtZTBPTVNvWThiYXRaYWxadVN5STAtem1pT1M5MV81VmU5SnlLMVpNUVZ6S19LcEYybVZvWElHZDkwREZrVGJmSm9Qdnc?oc=5"
     },
     {
-      "source": "Al Jazeera",
-      "title": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMW1sNm8zc2FEbjNoSzl3THRWV1JWXy1ObG9udC1oUFQxTVVQQkJ2THpXN1pWUTNrSktDcEJvVlIycEhqZEw2THFvQk5ub3N5X1VFYzVCSFczNVNueUxsSUhvaGRiZlFIZ3RsOUo3UXFja2R0RTNFenVRaW9GcE0wY0dzSFltX3RVWXZUTjFkZDJ1N2Y4RHlkN09yMUNrZUV6MzZRYlJIcl9hUE40MER4VNIBtgFBVV95cUxQRndrYTR0MVlzTUVhS3ZMX2htR1BITkRyb2tkWngyRDluSi1Rbjk3b3F5S05EUlZCRUt5WXduZXZzdjhMM0hqWWgxQV9Cd1RzcUpVbHp6VWw1SXJrY0RGamNuVWxGMURLRHRKYXd4RHdpakptaFV0N0Q3bFZDSm96R013RzY1cnVJdTUxRHBzb01QVi1aV1E5RWFxN1lvVS1fMUdNcXFPbUFtV0IwYUc5dXZpQVFQQQ?oc=5"
+      "source": "ABC - Breaking News, Latest News and Videos",
+      "title": "Russian strike on passenger bus in Ukraine kills at least 20, injures 11, officials say",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMXpibERCaGk3LW03UFdwU0lHMWpUT3NveVhiV1BnSXAyOGlxMUJBRW9GOXVCS2RZZGhLYlFYdnJzLVhTV3dXR3l2VW5XTV9aTk4xamdWQ3FQRGxxa0VyUURBRUlhSkl0SDFDVU10TVNPVU9rUW1ZZG8xa0dFUFNod251akFuWmV3bHZzeHI0VWxsOEtRREJ1U3BETVM3TlAwdWo1bGFjWdIBrAFBVV95cUxQTWwyYTVHNmtQblB4OGhXOUVIODNvUVV5TlRLaVhIYUNWZ04zWTRDeEJkeGVWN1BZUWdMZkE1LU5sZ0ctTmtpekN5QXJTYWpuOUFCMll5WkFYeGtuWGZPZWFGbnF3Ry0tM2VVS0YyYWJ1QVNWRjdSc0RLNVE1OGhvR2JvbWdlMHB6aTFoYkR3T05fLVZUOEFHcTVIOWIwYjVMSzFmT3RBNXNmZDNI?oc=5"
+    },
+    {
+      "source": "BBC",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ONnd4TTZnbktDWlp3Q2dwX2VodkNMQlRuNndVbzNlQXR3Y3BaVVRWM0pVek9PX0c3UTNwU011cjRkdFhrdXRZWVBjcWhET21qblJaeUt4Y2s5MjM0d0E?oc=5"
+    },
+    {
+      "source": "Reuters",
+      "title": "The challenges awaiting Gadi Eisenkot, Israel's new leader",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekw5dXFjQ0dRZWotLVlUbXlfRVhfSEtuMS14cnpvTmVSa1hsZjdlYzhadU42cjlzQ2ZCbFc1NUZhMXRKWFIzRmN3cnhCZG1BZnI1cm9wdnNKZ0xJelhmV3hRRU1MWXBGZGZoelljMnBqSUxlOEQzZERuSzJFZmNDaXBMeXRENFdQMDVQcmhOWTFMdVc5bVM0VVpZaXZVdWx3R0JLSHJYYm5hbUg0MzhMcU13?oc=5"
+    },
+    {
+      "source": "Reuters",
+      "title": "Kyiv blast kills general, Ukraine calls attack terrorism",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ?oc=5"
     }
   ]
 }
