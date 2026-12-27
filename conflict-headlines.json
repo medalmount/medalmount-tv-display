@@ -1,10 +1,25 @@
 {
-  "updated": "2026-12-26T23:14:48.888559+00:00",
+  "updated": "2026-12-27T02:35:24.341783+00:00",
   "items": [
     {
       "source": "The Guardian",
       "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOGZDYXpWX0JhUjg3UndfNkVRblRVQXAybXgxRzA1UEpkX2YyTkR3OURwX0hsUzgya09pTTE4dmh6Z3J1aWQzUks4MC02UXI3RzBtbjhDYU85Ny14aHFjNzIwZTNLbHdrdmZRRG1VTVNOZ18tMlFaMXRwdFFXdTB0aVRMRE1jME9WSDVGcGp5amhPeG5fbzAycEVQZ1ZPWjJGLUZWZG1tcUpkSG01TGJ6VF94T2xDVlUxX1JN?oc=5"
+    },
+    {
+      "source": "ABC & Headlines – Australian Broadcasting Corporation",
+      "title": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnpsRmVISGNWMnhqalZLcmJUS2hGRmZMREpRUUwxNHM3SWRUWXZUeVBPWjJxMFRlUjRUU1RLSzVzeHk1RUNGWVBHQVc4VGFXNkUyVWloTEtKWHZ3MkJkaWdDTEpNNVZqTnktYmNYbC1TVHdxLUY0bTgxSDdid1doeTFqZmtEZExMbVMxUXlqTnZUNGpkWXRMOEc2TUI5b0kwbXFjV3NZYUc?oc=5"
+    },
+    {
+      "source": "BBC",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5"
+    },
+    {
+      "source": "The Guardian",
+      "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUVNLc3lFNzNoU0FSbTNNWUpoMDFZWkhDSngzbEVkRkJkZDNrc09JVFgyUkg0c3lSQTlJOWVQaU0zd2YwcTZTMlRvQUE0S2hjN2pKMDBSOXExSFVxdF94SWhWNUZjUDA2bFNZT2VNUF93MmswMjZLS0ZGV04yMDZYUEpuVjAtUU1icV95d2o0cWJqUzktY1BXYk1vN3RRbFVBbmxHc3hBNDdDVXB4cTNYUUZjcFVfaFdQeTJmM3ZHOE9TQ1hseGlobktxb3FVdEp4MExsOFl3dnYwVHJS?oc=5"
     },
     {
       "source": "ABC & Headlines – Australian Broadcasting Corporation",
@@ -17,39 +32,24 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TNmJ0V3U3bmhiczlZRnJtUEwwdGJGUll1WEJranI2aVF1RVpwY0M1WnpEZ3ZfaVNPcDBoSDI5ZmJsRjlPdmFTVWt1WVZsZkFEWXRKV3I0V1dHc0E?oc=5"
     },
     {
-      "source": "The Guardian",
-      "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUVNLc3lFNzNoU0FSbTNNWUpoMDFZWkhDSngzbEVkRkJkZDNrc09JVFgyUkg0c3lSQTlJOWVQaU0zd2YwcTZTMlRvQUE0S2hjN2pKMDBSOXExSFVxdF94SWhWNUZjUDA2bFNZT2VNUF93MmswMjZLS0ZGV04yMDZYUEpuVjAtUU1icV95d2o0cWJqUzktY1BXYk1vN3RRbFVBbmxHc3hBNDdDVXB4cTNYUUZjcFVfaFdQeTJmM3ZHOE9TQ1hseGlobktxb3FVdEp4MExsOFl3dnYwVHJS?oc=5"
-    },
-    {
       "source": "Al Jazeera",
       "title": "Poland and Finland report new Russian military airspace violations",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQUVuNzI5SmhXbnItay1ERUs2UlV2R3Q1di13MjRKb1VPYWNXNDFza3lkYmNWWVJ1X2x4Y3ZuU0tyLVNfM3JvMHV2Z0ktWkRHUVN6dVRUYU9pX3Z6SnZfeUR4MGczdTloVDFYLWQxMTNkcXNHTkk4QUgwZDNldm5CYi05dV9EZWtfQ2F0QTFKdVBZcFNIdFkwSzA0ZzdSek1BSWRNYkNXemxvTVU20gGyAUFVX3lxTE5MTmhoMmlnb3NFaERyMHloTy0xZ04xclg4VVpyeVlrZEtlWV9wZHZxVmppS2Y4U2laNGtkeUlURDB5bWx3MU9PWExXYWtWVlFNQnlJSno1SkJvSzhUQ0F1Q1d1b3ZyWmhlVVRQNElMckFXS0pTSnBZVmJKTkZIa0k1Vm4zTlptbGtaZk9WRzBjVmhyYkJDTDZhVWxmcUVXbXNCVHpaYk1uTzVfTzVjSjRkV1E?oc=5"
     },
     {
       "source": "Al Jazeera",
-      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2prcUtwQVJXRVRMbHBPbGVxSkw5a2FrSUJWQ2ZRNTZ2WF8ybFo3S19sM1IzZUxXTFNjZFFjVi0ybDctVC1UZ3p4dHZBMFNteGVkb25kdFpteWpodG4xT0NGXzdySHJXcUhVMmlvczZpOXdKRnhoUXZLSWtKSld2YzB1TnRsOFEzQ3NzcmNBWXZMRGxWckhJT1ZlLW13SUJpckdsczVHcm5vQ3g4VjFxclRhMjRuRjDSAbwBQVVfeXFMUExlOFE5cHFmd3lYaUNER1VzTlYyUEQ5VU13a1FseU5mQVNmcHhPMmVEc0NDdHJpbFBhTlQ1OVpfLUh2bWpsNjR5ajZrdW96aGZLRkNwVXBTS1ppU1c1YmM3TkM3S0wyaVBJckxiVGhpd2Rqd2ZyNUNiTjNCS2gyZHpiYmI5OU52NW5IUFc0cU95VTljV2tkRWp0RVZMd0kxY3Bla292NzRLNnAyX3JzRzVCdTZGTU5Qb2JjOXM?oc=5"
-    },
-    {
-      "source": "The Guardian",
-      "title": "Ukraine war briefing: Finland reports new suspected Russian violation of its airspace",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWhEVUZiY3EtUk1yMDM1T0tVRnEyb21RajFXR1liVEY3ZC0wR0kwZHprYlc1WXNVRjFCNW12TTBObDVlRW1yUTNUZDl3SHhIbVZWNFNaLVNTZ1NETmFmYzFmMG9Qd2dSc3F6eUdjbXc2WXdNY2tRLW92ZnAyUlEycmxDc1FaVWpkd096Q19PR3h1VGYxZTI3OFBZRHFsRU1nd3VSQTlPUTcxVUU3Y29CeC1ENEkwMm1ELURnQ3p0V1M?oc=5"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5"
-    },
-    {
-      "source": "The Guardian",
-      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkVoSEp3V1VoSjBMSktILWJBNVpZSC1OZVI1dnhyeGpVVS1BVmdvMzk2N2pBcHZkbzhEc0NPMWU1NEJsd2JXSGdrMXZrUlhnb3RReXltSlBrMXNpZjZrS3hzaHhlbkN2UWJySjFmUUdUNWdyb0NiTi1SWjRvbFh4SjIwYmxhWWVvWVcwWllUZU92MjZsdUkzaEpEWGcxU01hRERFWWl2VVY1dzNmbl9KMERyd2tSUnNTTUl3c2pn?oc=5"
+      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzZSeFRlTnVKdXUtQVpPbFNDOFNhbXR1OVFrblJVdDBUNXcwNnM2eFNiMGc0a3loOVk3aTEwN0p4NDBIMVdKY0Jlam8zU0xCa0t3ckJyUlFzcGtPcjVVVjNNS3d6Wm9scU9IWFducV85dWpLck9jb3dMSERiLUhicVQ2c1p6RmI4bUFTTmV0VG1vNEZmMlpUVVZxSG80OFZhS3BMedIBqgFBVV95cUxPQ01tZ2V3ZE9IR09iYjNxN0JnRlJSX0RFODdxMTU3M1NhaHp2MUhJQUlBMnJOTE5zb0xXVXMzXzlWbm1YMWdYMkFyNTZnNXpZVkhZNFdMeUxFUHhaN0hadVpTbTFLWmpZR1A4dHAtVUFzc3FlNVZSVzliRFVFX0lybFJTZ2tPRTZtR1F1QXc1MmFyOWJ3NUJFVUJZQ1p6QmhTTHFfVUktRDZQQQ?oc=5"
     },
     {
       "source": "Al Jazeera",
       "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE?oc=5"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5"
     },
     {
       "source": "Al Jazeera",
@@ -62,9 +62,19 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUEdpeDc4UTZwUE4wU0xwZG9acGVmQUtFMjZRdkJRVQ?oc=5"
     },
     {
+      "source": "The Guardian",
+      "title": "Ukraine war briefing: Finland reports new suspected Russian violation of its airspace",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWhEVUZiY3EtUk1yMDM1T0tVRnEyb21RajFXR1liVEY3ZC0wR0kwZHprYlc1WXNVRjFCNW12TTBObDVlRW1yUTNUZDl3SHhIbVZWNFNaLVNTZ1NETmFmYzFmMG9Qd2dSc3F6eUdjbXc2WXdNY2tRLW92ZnAyUlEycmxDc1FaVWpkd096Q19PR3h1VGYxZTI3OFBZRHFsRU1nd3VSQTlPUTcxVUU3Y29CeC1ENEkwMm1ELURnQ3p0V1M?oc=5"
+    },
+    {
       "source": "Al Jazeera",
       "title": "War and inflation define uncertain future prospects for Iranians",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTREYnllVXdzVU96QWJJdGpJOE1NY1A3endVNHN6cWJXRXRFZ0dQc0cxVjVybjRzLTBMNktwOUVOd01vVC1kaG5NR3EwcENwUkd0ZzhPRElXbWROVFF4UVBKdFNKRFN5NGIyS01HWlRfa05mNUVWd1FuU2RLMFEyakxEUXpDOTBhRUp1cTRfb09BNzJaajkwVldKQ3hTcTRuTVJGM0U2R0Vsd1ZlejRGTGJJM3hEZ9IBuwFBVV95cUxNZWlRRnhPSDhpejhOSmtveEJOX3A5TjJCNWJkZmc4VzgyMDQteTlqQzlaMW5sOVVwNDZxeWFLSE1XSTRodmVXX204alNpSHpTNE0xUGlobHhCSFVHT055cjUwQThMb0Z6UlQ3cWVyMlpScXdDWDJMMC01NU5fRWFTZlhBNnVBMkc0aG4tTGNpZFIyaUZrSTlubGpFaDZROXNEbWYzR0ZxOTlucTFyamtNUlhkXzRQTWs0MXg4?oc=5"
+    },
+    {
+      "source": "The Guardian",
+      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkVoSEp3V1VoSjBMSktILWJBNVpZSC1OZVI1dnhyeGpVVS1BVmdvMzk2N2pBcHZkbzhEc0NPMWU1NEJsd2JXSGdrMXZrUlhnb3RReXltSlBrMXNpZjZrS3hzaHhlbkN2UWJySjFmUUdUNWdyb0NiTi1SWjRvbFh4SjIwYmxhWWVvWVcwWllUZU92MjZsdUkzaEpEWGcxU01hRERFWWl2VVY1dzNmbl9KMERyd2tSUnNTTUl3c2pn?oc=5"
     },
     {
       "source": "The Guardian",
@@ -73,23 +83,13 @@
     },
     {
       "source": "Al Jazeera",
+      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTVQWC1COGdnN1dWV1hNVFpfWWdTUDBrM04xV2k5QVB4Y0p2VWV5bkVGUS1tRjlSR0t3MTlITElFVm1RWkkyb0tDa1FvbFVVN3ktNjdMeUFPREJOTEN5d1NjYzNfTmJ0SVhXbXJxUG5ZYk5nR0dXTlZtdGRtaGNja3N6S3ZfWTRVMHdjRTk1dE53ZnpRUXdGZGl1MnNxZ0o0UW56bVpYNDhQd18xNWozaVh30gG3AUFVX3lxTE5HclM4YUZIdmFYdjlBdzM3X25Mbmc0Z0VVeGNZUE45QlItVVdsZmRuT0l3UlNCbEM3VlY5ak9JZGk1VmhHcGtMSTlRdlJOdjhlY0ZkbTd3dDBjcEV5QmFBNjNVQUg2aDBkVERLLXRkVVR6NHVuY05KdkRRNjVaSXliTEkxeGtLdHVyYnN0Zm1FVmpNb1FDdXJWOU5BVzFvWlFhV3BueF9OMFVXZTVzSU1uZXhWQk9wRQ?oc=5"
+    },
+    {
+      "source": "Al Jazeera",
       "title": "What’s happening along the Sudan-Ethiopia border?",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYXB0ZDBSaU9RNjl4bm1zXzV6aWk0Q1ZXWklaNDVtX1JYZ0x5RGtYazIxOXhMaDN2SEgxbTlqNVlUYW1wX2M3dGxGeVpBX09qTkF3QzFCR1FkdzI4ZzlHWEt0T1AxUjN4RkNoMlZPWDFBSXVNdVRIeV85dTFKXy0tMV9ucjl1emlQdEpHbTZjb2swY3pmbG9TWml1WjZLNzZJYlJYbkphMDZWYkJV0gGyAUFVX3lxTE5LQjNHeFRjSFJyTDZreFdhWE5oQ3Vha012RDJ2QVFvNkx3M0cwRmtQNk9MbjQ5M3p4M0w1VEpTZG85SDVXRUdYVGRKNWZ0Z3hOd0hxclEtUV9LTzNVUWdWZXZwMnRMbW9VVGNGZ0t1OWYxN0M3WUM2Y3FfOFd2ZGRJNlVQWng2MVpjeGZmVGNqT05YVWFuQ00tZnhkcTV3SUd5b2UtUFFwODVBNzFjb240aHc?oc=5"
-    },
-    {
-      "source": "Reuters",
-      "title": "Israeli military says it struck Hezbollah's chief of staff",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5"
-    },
-    {
-      "source": "BBC",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzZTZmanoyTTNJRGdlX0pITmhUYVZUREtjcHhIYU56S0pzaVlNWWlRQi1ZYnludU8tTGtXMklRa2hHbnA2Y1lqTFRlVk4td2FfVjBuOUYtNU1qb0E?oc=5"
-    },
-    {
-      "source": "BBC",
-      "title": "Newshour | Russia resumes strikes across Ukraine after ceasefire ends",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iYXl2VlFoT25Pc0ZCSlNKdE5oX2pyMFRNVXRnOHhOV19HM0piOWItWEJ6RzBBYnYyNnZzNk82WEhTNFZjSVJXSnQ3eHVhNnNfTTEzRmgxdk5Hdw?oc=5"
     }
   ]
 }
